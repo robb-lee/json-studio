@@ -136,7 +136,7 @@ export function JsonTableView({ className }: JsonTableViewProps) {
             <tbody className="divide-y divide-gray-200">
               {filteredRows.map((row) => (
                 <tr key={row.__index} className="hover:bg-gray-50">
-                  <td className="px-4 py-3 text-gray-600">{row.__index}</td>
+                  <td className="px-4 py-3 text-gray-600">{(row.__index ?? 0) + 1}</td>
                   <td className="px-4 py-3">{formatCellValue(row.__value)}</td>
                 </tr>
               ))}
@@ -172,7 +172,7 @@ export function JsonTableView({ className }: JsonTableViewProps) {
               {filteredRows.map((row, index) => (
                 <tr key={row.__index || index} className="hover:bg-gray-50">
                   <td className="px-4 py-3 text-gray-600 sticky left-0 bg-white">
-                    {row.__index !== undefined ? row.__index : index}
+                    {row.__index !== undefined ? row.__index + 1 : index + 1}
                   </td>
                   {columns.map((column) => (
                     <td 

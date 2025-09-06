@@ -22,8 +22,24 @@ function App() {
   const leftToolbarButtons = [
     {
       label: 'Open',
-      onClick: () => document.getElementById('file-open')?.click(),
-      tooltip: 'Open file (⌘O)'
+      tooltip: 'Open...',
+      menu: [
+        { label: 'From File', onClick: () => document.getElementById('file-open')?.click() },
+        { label: 'From URL', onClick: async () => {
+            const url = window.prompt('Enter URL to load JSON from:')
+            if (!url) return
+            try {
+              const res = await fetch(url)
+              if (!res.ok) throw new Error(`HTTP ${res.status}`)
+              const text = await res.text()
+              setInputJson(text)
+              setError(null)
+            } catch (err) {
+              setError(`Failed to fetch URL: ${err?.message || err}`)
+            }
+          } 
+        },
+      ]
     },
     {
       label: 'Save',
