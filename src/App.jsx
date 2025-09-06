@@ -5,6 +5,7 @@ import { StatusBar } from "@/components/StatusBar"
 import { Toolbar } from "@/components/Toolbar"
 import { SimpleJsonEditor } from "@/features/json/SimpleJsonEditor"
 import { ResultTabs } from "@/features/json/ResultTabs"
+import InstallPrompt from "@/components/InstallPrompt"
 import { 
   ClipboardPaste,
   FolderOpen,
@@ -145,6 +146,7 @@ function App() {
           />
         </main>
         <StatusBar />
+        <InstallPrompt />
       </div>
     </TooltipProvider>
   )
