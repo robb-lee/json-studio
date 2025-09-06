@@ -1,4 +1,4 @@
-import { Sparkles, Upload } from "lucide-react"
+import { Upload } from "lucide-react"
 import { SimpleButton } from "@/components/ui/SimpleButton"
 import useJsonStore from "@/store/useJsonStore"
 
@@ -47,9 +47,7 @@ export function AppHeader() {
       <div className="mx-auto max-w-7xl px-4 py-3 flex items-center justify-between">
         {/* Left - Brand */}
         <div className="flex items-center gap-3">
-          <div className="size-7 rounded-xl bg-slate-900 grid place-items-center">
-            <Sparkles className="h-4 w-4 text-white" />
-          </div>
+          <img src="/favicon.svg" alt="JSON Studio" className="h-7 w-7" />
           <h1 className="text-lg font-semibold tracking-tight">JSON Studio</h1>
         </div>
 

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#0ea5e9"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="url(#g)"/>
+  <!-- Curly braces to represent JSON -->
+  <path d="M27 14c-6 0-10 4-10 10v2c0 3-2 5-5 5 3 0 5 2 5 5v2c0 6 4 10 10 10" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M37 14c6 0 10 4 10 10v2c0 3 2 5 5 5-3 0-5 2-5 5v2c0 6-4 10-10 10" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Small dot accent -->
+  <circle cx="32" cy="32" r="1.8" fill="#fff" opacity="0.85"/>
+</svg>
+
